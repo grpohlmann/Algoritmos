@@ -1,0 +1,1 @@
+print("Nome completo: Germano Rubert Pohlmann\n","Idade: 24\n","Cidade: Porto Alegre")

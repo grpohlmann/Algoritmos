@@ -1,0 +1,1 @@
+print(" Nome","||","Idade\n","Roberto","35\n","Paula","18\n","João","10")
